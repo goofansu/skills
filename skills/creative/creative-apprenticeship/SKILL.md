@@ -54,10 +54,3 @@ Adapt the format to the request. For a substantial exploration, return:
 5. Reusable takeaways and unresolved questions.
 
 For a narrow vocabulary or reference request, return only the relevant concepts, comparisons, and usable language. Clearly label subjective judgment and untested hypotheses.
-
-## Sources of inspiration
-
-- Jason Liu, *Execution Is Free. How Ambitious Are You?* — https://youtu.be/bFcob2p6u3A
-- Felix Rieseberg, *How to be more ambitious: A tutorial for humans with models* — https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/
-
-This workflow is a synthesis inspired by these pieces, not their authors' verbatim methodology.
