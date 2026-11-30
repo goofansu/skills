@@ -20,10 +20,12 @@ If either is missing, stop and report which one is missing.
 
 ## Workflow
 
+Set `skill_dir` to the absolute path of the directory containing this skill’s `SKILL.md`.
+
 ### 1) Extract layout text
 
 ```bash
-bash ./.agents/skills/cn-vocab-worksheet/scripts/extract_text.sh "path/to/unit.pdf" > ./.tmp_<unit-slug>_layout.txt
+bash "$skill_dir/scripts/extract_text.sh" "path/to/unit.pdf" > ./.tmp_<unit-slug>_layout.txt
 ```
 
 ### 2) Discover/extract embedded images
@@ -40,7 +42,7 @@ If images exist, refresh snippet file:
 ### 3) Build HTML using template
 
 Read:
-- `./.agents/skills/cn-vocab-worksheet/assets/base-template.html`
+- [the worksheet template](../assets/base-template.html)
 
 Section order:
 1. 重点单词
