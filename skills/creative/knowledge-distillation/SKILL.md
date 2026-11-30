@@ -1,53 +1,28 @@
 ---
 name: knowledge-distillation
-description: Extract transferable vocabulary, principles, professional methods, evaluation criteria, and lessons from a project, reference, experiment, or conversation. Invoke only on explicit user request.
+description: Turn project evidence into reusable lessons and decide where they belong.
 disable-model-invocation: true
 ---
 
 # Knowledge distillation
 
-Turn experience into reusable creative knowledge rather than a long conversation summary.
+## 1. Select lessons
 
-## Gather evidence
+Review the requested sources. Keep vocabulary, principles, methods, patterns, evaluation criteria, or lessons only when you can name a concrete situation where they would help again. Separate transferable lessons from project decisions and open hypotheses. Preserve the context that limits what the evidence supports.
 
-Use the requested sources: project decisions, artifacts, references, feedback, experiments, and outcomes. Distinguish observed results from proposed ideas, personal preferences, and unverified claims. Preserve relevant provenance (source URLs, file paths, test conditions, or decision context). Do not invent evidence.
+## 2. Write reusable entries
 
-## Extract and classify
+For each entry, state the **lesson**, **when to reuse it**, and **evidence**: cite the source and mark whether the claim is observed, inferred, or untested. A useful entry tells the reader what to do or notice in the next case. Add only fields that improve reuse: a definition, example, actionable wording, trade-off, alternative, or verification check.
 
-Select only durable, useful insights:
-- Vocabulary: professional term, definition, example, observable effect, and contrasting concepts.
-- Principles: when and why a technique works, boundaries, and trade-offs.
-- Methods: steps, prerequisites, outputs, and verification criteria.
-- Patterns: reusable problem–solution combinations with context.
-- Evaluation: success criteria, test methods, and failure signals.
-- Lessons: failed approaches, reasons supported by evidence, and next experiments.
+If the user supplies a knowledge base, check for an existing entry before proposing a new one. Suggest merging or linking related entries while keeping their sources and differences.
 
-Separate cross-project knowledge from project-specific decisions and temporary session context. Do not promote a single preference or experiment into a universal rule.
+## 3. Route the result
 
-## Knowledge entry template
+| Material | Suggested home |
+| --- | --- |
+| Transferable concepts, methods, and patterns | Personal knowledge base |
+| Accepted project decisions, standards, and supporting evidence | Project docs |
+| Durable, accepted instructions for future agent work | Personal or project AGENTS.md |
+| Unresolved hypotheses or temporary preferences | Session notes or a next experiment |
 
-For each important concept, use a compact Markdown entry:
-
-- **Concept:** canonical term and relevant domains
-- **Definition:** plain-English explanation
-- **Use when:** problem or intended effect
-- **Example:** concrete example or reference
-- **Agent instruction:** actionable wording
-- **Trade-offs / alternatives:** when not to use it and related concepts
-- **Verification:** observable success criteria or experiment
-- **Evidence:** source, context, and status (observed, inferred, or untested)
-
-Avoid duplicating existing entries when a knowledge base is supplied. Merge or cross-link related concepts, preserving sources and meaningful differences.
-
-## Decide where knowledge belongs
-
-- Personal knowledge base: transferable concepts, methods, patterns, and references.
-- Project docs: domain context, accepted decisions, evidence, and project-specific standards.
-- Personal or project AGENTS.md: concise, durable, accepted instructions that should guide future work.
-- Session: unresolved hypotheses, temporary preferences, and next experiments.
-
-Return proposed entries and suggested destinations. Write files or change persistent instructions only when the user requests it, following the existing repository conventions. Never silently promote tentative findings to AGENTS.md.
-
-## Output
-
-Summarize the most important lessons, present reusable entries, identify proposed updates (if any), and list unresolved questions or the next useful experiment. Keep the result proportional to the source material.
+Return only the strongest entries and their proposed destinations. The work is done when each entry has a source and a concrete reuse case, or you have said why there is not enough evidence to retain it. Update files or standing instructions only when requested.
