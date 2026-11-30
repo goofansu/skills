@@ -26,14 +26,6 @@ For substantial, exploratory, or unfamiliar creative tasks:
 - Prefer working experiments, relevant tests, and independent evidence over unsupported claims of quality.
 - Distinguish observations, assumptions, recommendations, and verified results. Report material checks that could not be performed.
 
-## Skills
-
-Suggest a relevant skill only when it would materially help. Load or execute these skills only on explicit user request:
-
-- `creative-apprenticeship`: expand ambition, discover expert workflows, learn creative vocabulary, and explore alternatives.
-- `design-critique`: evaluate creative work, diagnose shortcomings, and design comparative experiments.
-- `knowledge-distillation`: extract transferable concepts, methods, evaluation criteria, and lessons.
-
 ## Knowledge management
 
 - Surface reusable insights when relevant; distinguish transferable knowledge from project-specific decisions and temporary session context.
