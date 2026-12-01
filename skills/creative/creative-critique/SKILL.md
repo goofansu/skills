@@ -1,0 +1,28 @@
+---
+name: creative-critique
+description: Judge a creative artifact, or compare alternatives, against its goal.
+disable-model-invocation: true
+---
+
+# Creative critique
+
+## 1. Set the lens
+
+Identify the artifact, its intended audience and experience, and its constraints. Use the project's acceptance criteria, then criteria the wiki holds for this kind of work; state any criteria you are assuming. The wiki's location should have been provided to you; if not, work without it and tell the user to run `/creative-setup`. Compare alternatives against the same criteria.
+
+## 2. Inspect
+
+Inspect the actual artifact or reference. For interactive work, try representative paths and states. Where the project has an outside judge (a test, a measurement, a recorded observation of the audience), run or read it and report the result. State what the available evidence cannot establish. Use domain vocabulary where it explains an observed choice.
+
+## 3. Give the verdict
+
+Lead with the verdict (ship it, give it another pass, or rethink the direction) and what to preserve. Prioritize findings by impact, confidence, and effort. For each priority finding, give:
+
+- **Observation:** what you saw and where.
+- **Effect:** how it helps or hurts the intended experience. Label interpretation or taste separately from evidence.
+- **Change:** a specific adjustment and its trade-off.
+- **Check:** what to inspect, measure, or observe afterward, and what would count as improvement.
+
+When a comparison would resolve uncertainty, specify the baseline, one meaningful change, and the outcome that would favor it. Report only the tests you performed.
+
+The critique is complete when every priority finding is traceable to evidence and has a check. Changes stay recommendations until the user asks for them. List any criteria or lessons new to the wiki so `/creative-distill` can file them.
