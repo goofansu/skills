@@ -1,6 +1,6 @@
 ---
 name: creative-ambition
-description: Raise a task's ambition before starting it. Choose from speed, altitude, depth, and range.
+description: Raise a task's ambition before starting it. Choose from Speed, Altitude, Depth, and Range.
 disable-model-invocation: true
 ---
 
@@ -14,11 +14,11 @@ State the task as asked, with the project's goal, audience, and constraints read
 
 ## 2. Raise it
 
-Pick the lens that would improve the task most. If the user names a lens, start there; if they ask to go deeper without making the task bigger, use Depth alone. Add another lens only when it materially improves the brief. Skip unused lenses without listing them. Name an outside judge for the recommended brief.
+Weigh all four lenses against the task, then pick the one that would improve it most. If the user names a lens, start there; if they ask to go deeper without making the task bigger, use Depth alone. Add another lens only when it materially improves the brief. Do not write up the lenses you set aside. Name an outside judge for the recommended brief.
 
-- **Speed: the same verified result in less time.** Keep scope, quality, and the evidence standard fixed. Name a shortcut that preserves the check, such as reusing a fixture, automating a repetitive step, or running independent checks in parallel. Compare time to the same evidence. Making a website render faster is an outcome, not by itself a Speed raise.
-- **Altitude: the outcome the task serves.** Ask "what should happen next?" until you reach it (fixing this crash becomes keeping the app crash-free). Then list what an agent needs to pursue that outcome unattended: the data it must reach and a way to reproduce the problem. Altitude fits work with a measurable outcome; where the result is judged by taste, put the effort into depth and range.
-- **Depth: the leading practitioner's version.** Keep the task's scope fixed. Name what a top professional in the field would do here that the task leaves out, the rawest material they would start from, and the instruments and methods they would use. Set a specific, hard target (200ms where the task says "faster"), and name one belief the project holds that the raw material could confirm or overturn.
+- **Speed: the same verified result in less time.** Keep scope, quality, and the evidence standard fixed. Name a shortcut that preserves the check, such as reusing a fixture or an approved template, automating a repetitive step, or running independent checks in parallel. Compare how long the baseline and the shortcut each take to reach the same evidence. Making a website render faster is an outcome, not by itself a Speed raise.
+- **Altitude: the outcome the task serves.** Ask "what should happen next?" until you reach it (fixing this crash becomes keeping the app crash-free). Then list what an agent needs to pursue that outcome unattended: the data it must reach and a way to reproduce the problem. Altitude fits work with a measurable outcome; where the result is judged by taste, use Depth or Range instead.
+- **Depth: the leading practitioner's version.** Keep the task's scope fixed, or Altitude's scope if you chose it too. Name what a top professional in the field would do here that the task leaves out, the rawest material they would start from, and the instruments and methods they would use. Set a specific, hard target (200ms where the task says "faster"), and name one belief the project holds that the raw material could confirm or overturn.
 - **Range: the fields that do this for a living.** Rewrite the task's nouns as verbs (a quarterly deck becomes "getting busy people to believe a story about cause and effect, and to decide, in 30 minutes"). The verbs name the fields. From each field take a method to carry out: do what a short seller does to research a position.
 
 **The outside judge.** Name what, other than you or the user, shows the result is right. Prefer a tool an agent can run for immediate feedback; next best is an observation the user makes of the real artifact with its intended audience.
@@ -27,7 +27,7 @@ Mark where each method and target comes from: the wiki, the project, or your own
 
 ## 3. Hand back the brief
 
-Set the baseline (the task done as asked) beside the raised version: the intended effect of each, what each costs, and when you would choose it. Give your recommendation and its cheapest first step.
+Set the baseline (the task done as asked) beside the raised version: the intended effect of each, what each costs, and when you would choose it. Give your recommendation and its cheapest first step. Name the lenses you set aside in one line, so the user can ask for one.
 
 Write the recommended version as a brief an agent can carry out cold: the outcome, the starting material, the methods, the target, and the judge. The direction is the user's to choose; rewrite the brief for the one they pick.
 
