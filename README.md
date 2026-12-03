@@ -9,7 +9,7 @@ User-invoked skills, all prefixed `creative-`, for developing projects with more
 | When | Skill | Result |
 | --- | --- | --- |
 | Once, before first use | `/creative-setup` | The wiki's location recorded in my agent instructions |
-| Before starting a task | `/creative-ambition` | A brief raised in altitude, depth, and range, with an outside judge |
+| Before starting a task | `/creative-ambition` | A brief using the most useful of Speed, Altitude, Depth, and Range, with an outside judge |
 | I can feel a reaction and cannot name it | `/creative-vocabulary` | The professional terms, and a sentence that asks for them |
 | I have something made | `/creative-critique` | A verdict with evidence, changes, and checks |
 | At the end of a session | `/creative-distill` | Reusable lessons filed in the wiki |

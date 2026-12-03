@@ -1,12 +1,12 @@
 ---
 name: creative-ambition
-description: Raise a task's ambition before starting it, in altitude, depth, and range.
+description: Raise a task's ambition before starting it. Choose from speed, altitude, depth, and range.
 disable-model-invocation: true
 ---
 
 # Creative ambition
 
-Turn the task as asked into a more ambitious brief. The raise comes from a changed approach: a further outcome, a practitioner's method, another field's technique.
+Turn the task as asked into a more ambitious brief. The raise comes from a changed approach: a faster path to the same result, a further outcome, a practitioner's method, or another field's technique.
 
 ## 1. Set the baseline
 
@@ -14,10 +14,11 @@ State the task as asked, with the project's goal, audience, and constraints read
 
 ## 2. Raise it
 
-Work all three axes, then name the judge. For an axis that leaves the task unchanged, say why in one sentence.
+Pick the lens that would improve the task most. If the user names a lens, start there; if they ask to go deeper without making the task bigger, use Depth alone. Add another lens only when it materially improves the brief. Skip unused lenses without listing them. Name an outside judge for the recommended brief.
 
+- **Speed: the same verified result in less time.** Keep scope, quality, and the evidence standard fixed. Name a shortcut that preserves the check, such as reusing a fixture, automating a repetitive step, or running independent checks in parallel. Compare time to the same evidence. Making a website render faster is an outcome, not by itself a Speed raise.
 - **Altitude: the outcome the task serves.** Ask "what should happen next?" until you reach it (fixing this crash becomes keeping the app crash-free). Then list what an agent needs to pursue that outcome unattended: the data it must reach and a way to reproduce the problem. Altitude fits work with a measurable outcome; where the result is judged by taste, put the effort into depth and range.
-- **Depth: the leading practitioner's version.** Name what a top professional in the field would do here that the task leaves out, the rawest material they would start from, and the instruments and methods they would use. Set a specific, hard target (200ms where the task says "faster"), and name one belief the project holds that the raw material could confirm or overturn.
+- **Depth: the leading practitioner's version.** Keep the task's scope fixed. Name what a top professional in the field would do here that the task leaves out, the rawest material they would start from, and the instruments and methods they would use. Set a specific, hard target (200ms where the task says "faster"), and name one belief the project holds that the raw material could confirm or overturn.
 - **Range: the fields that do this for a living.** Rewrite the task's nouns as verbs (a quarterly deck becomes "getting busy people to believe a story about cause and effect, and to decide, in 30 minutes"). The verbs name the fields. From each field take a method to carry out: do what a short seller does to research a position.
 
 **The outside judge.** Name what, other than you or the user, shows the result is right. Prefer a tool an agent can run for immediate feedback; next best is an observation the user makes of the real artifact with its intended audience.
