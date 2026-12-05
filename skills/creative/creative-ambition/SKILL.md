@@ -23,7 +23,7 @@ Weigh all four lenses against the task, then pick the one that would improve it 
 
 **The outside judge.** Name what, other than you or the user, shows the result is right. Prefer a tool an agent can run for immediate feedback; next best is an observation the user makes of the real artifact with its intended audience.
 
-Mark where each method and target comes from: the wiki, the project, or your own knowledge. Those from your own knowledge are provisional until the judge or a source confirms them.
+Mark where each method and target comes from: the wiki, the project, or your own knowledge. When using a wiki method, carry over its own evidence mark (observed, inferred, or untested) and what it covers, not the page’s overall mark. If it has no mark, say so rather than guessing. Those from your own knowledge are provisional until the judge or a source confirms them.
 
 ## 3. Hand back the brief
 
