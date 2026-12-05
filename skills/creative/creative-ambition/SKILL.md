@@ -16,7 +16,7 @@ Then find the next bottleneck: imagine building were ten times cheaper and name 
 
 ## 2. Raise it
 
-Weigh all four lenses against the task, then pick the one that would improve it most. If the user names a lens, start there; if they ask to go deeper without making the task bigger, use Depth alone. Add another lens only when it materially improves the brief. Do not write up the lenses you set aside. Name an outside judge for the recommended brief.
+Weigh all four lenses and choose the one that best addresses the bottleneck. Name it and explain the connection in one sentence. If the user names a lens, start there; if they ask to go deeper without making the task bigger, use Depth alone. Add another lens only when it materially improves the brief. Do not write up the lenses you set aside. Name an outside judge for the recommended brief.
 
 - **Speed: the same verified result in less time.** Keep scope, quality, and the evidence standard fixed. Name a shortcut that preserves the check, such as reusing a fixture or an approved template, automating a repetitive step, or running independent checks in parallel. Compare how long the baseline and the shortcut each take to reach the same evidence. Making a website render faster is an outcome, not by itself a Speed raise.
 - **Altitude: the outcome the task serves.** Ask "what should happen next?" until you reach it (fixing this crash becomes keeping the app crash-free). Then list what an agent needs to pursue that outcome unattended: the data it must reach and a way to reproduce the problem. Altitude fits work with a measurable outcome; where the result is judged by taste, use Depth or Range instead.
@@ -29,8 +29,8 @@ Mark where each method and target comes from: the wiki, the project, or your own
 
 ## 3. Hand back the brief
 
-Set the baseline (the task done as asked) beside the raised version: the intended effect of each, what each costs, and when you would choose it. Give your recommendation and its keep-or-stop rule: the decision it informs, the baseline, the cheapest check that could change your mind, a stronger check to run only if the idea survives, and the result that would make you keep, revise, or stop it. Add a decision date for a live trial. Name the lenses you set aside in one line, so the user can ask for one.
+Set the baseline (the task done as asked) beside the raised version: the intended effect of each, what each costs, and when you would choose it. Give your recommendation. Name the lenses you set aside in one line, so the user can ask for one.
 
-Write the recommended version as a brief an agent can carry out cold: the outcome, the starting material, the methods, the target, the judge, and the keep-or-stop rule. The direction is the user's to choose; rewrite the brief for the one they pick.
+Write the recommended version as a brief an agent can carry out cold: the outcome, the starting material, the methods, the target, the judge, and the keep-or-stop rule. State the rule only here: name the decision, the baseline, the cheapest check that could change it, a stronger check only if the idea survives, and what would make you keep, revise, or stop. For a live trial, add a decision date. The direction is the user's to choose; rewrite the brief for the one they pick.
 
 The brief is done when every raise names a concrete method, material, or field, and the judge is something that can be run or observed. List any terms or methods new to the wiki so `/creative-distill` can file them.
