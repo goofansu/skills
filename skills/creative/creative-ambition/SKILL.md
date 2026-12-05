@@ -25,7 +25,7 @@ Weigh all four lenses and choose the one that best addresses the bottleneck. Nam
 
 **The outside judge.** Name what, other than you or the user, shows the result is right. Prefer a tool an agent can run for immediate feedback; next best is an observation the user makes of the real artifact with its intended audience. When the result is partly judged by taste, split the judge. **Fidelity** gets a runnable check against the real thing, such as a screenshot diff of the same state at the same size. **Direction** gets an observation: can the audience tell what changed and where to look? Settle fidelity before spending on effects.
 
-Mark where each method and target comes from: the wiki, the project, or your own knowledge. Those from your own knowledge are provisional until the judge or a source confirms them.
+Mark where each method and target comes from: the wiki, the project, or your own knowledge. When using a wiki method, carry over its own evidence mark (observed, inferred, or untested) and what it covers, not the page’s overall mark. If it has no mark, say so rather than guessing. Those from your own knowledge are provisional until the judge or a source confirms them.
 
 ## 3. Hand back the brief
 
