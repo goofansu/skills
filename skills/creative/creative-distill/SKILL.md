@@ -33,6 +33,6 @@ Everything else stays a proposal for the user to accept:
 | --- | --- |
 | Accepted project decisions, standards, and their evidence | Project docs |
 | Durable instructions for future agent work | Personal or project `AGENTS.md` |
-| Untested lessons, unresolved hypotheses | A next experiment: the question, the baseline, one change, and the observation that would settle it |
+| Untested lessons, unresolved hypotheses | A next experiment: the question, the baseline, one change, the observation that would settle it, and what would make you keep, revise, or stop |
 
 The work is done when every kept lesson has a source and a reuse case, the wiki's index and log reflect what was filed, and you have reported each page changed, each proposal, and each candidate dropped for want of a reuse case.
