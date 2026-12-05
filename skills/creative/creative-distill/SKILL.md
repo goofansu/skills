@@ -16,16 +16,16 @@ For each lesson, state:
 
 - **Lesson:** what to do or notice in the next case.
 - **Reuse when:** the situation that should bring it to mind.
-- **Evidence:** the source (project, file, or session), marked observed, inferred, or untested, with the context that limits what it supports.
+- **Evidence:** the source (project, file, session, or published work), marked observed, inferred, or untested, with the context that limits what it supports. When a lesson reaches you through a skill or agent instructions, cite the source that text drew from; with none, the lesson is your own and untested. The wiki feeds these skills, so citing a skill as evidence makes the wiki vouch for itself.
 
-Add a definition, example, reusable wording, trade-off, or check only where it improves reuse, and mark anything you supply from your own knowledge as unchecked.
+Add a definition, example, reusable wording, trade-off, or check only where it improves reuse, and mark anything you supply from your own knowledge as unchecked. An example drawn from a project uses that project's facts as its source records them.
 
 ## 3. File them
 
 Transferable lessons go to the wiki, untested ones included and marked as such. Its location should have been provided to you; if not, stop here, hand the entries to the user, and tell them to run `/creative-setup`.
 
 1. Save the entries as one dated note in its `raw/` directory, named `YYYY-MM-DD-<project>-<topic>.md`.
-2. Ingest that note as the wiki's own instructions describe, merging into an existing page wherever one covers the lesson.
+2. Ingest that note as the wiki's own instructions describe, merging into an existing page wherever one covers the lesson. When you extend a method credited to a source, keep the source's claim as it made it and give your addition its own source and evidence mark, so a reader can tell the source from your reading.
 
 Everything else stays a proposal for the user to accept:
 
@@ -35,4 +35,6 @@ Everything else stays a proposal for the user to accept:
 | Durable instructions for future agent work | Personal or project `AGENTS.md` |
 | Untested lessons, unresolved hypotheses | A next experiment: the question, the baseline, one change, the observation that would settle it, and what would make you keep, revise, or stop |
 
-The work is done when every kept lesson has a source and a reuse case, the wiki's index and log reflect what was filed, and you have reported each page changed, each proposal, and each candidate dropped for want of a reuse case.
+A wiki page records the open question an experiment would settle; the experiment's plan stays in the proposal.
+
+The work is done when every kept lesson has a source and a reuse case, every claim credited to a source appears in that source, the wiki's index and log reflect what was filed, and you have reported each page changed, each proposal, and each candidate dropped for want of a reuse case.
