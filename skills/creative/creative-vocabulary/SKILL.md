@@ -20,7 +20,7 @@ Query the wiki and reuse a term it already holds. The wiki's location should hav
 - **Meaning:** one plain sentence.
 - **Here:** where it appears, or is missing, in this artifact.
 - **Contrast:** the neighbouring term it is easily confused with, or what the opposite looks like.
-- **Ask:** a sentence the user can reuse to request it from an agent.
+- **Ask:** a reusable sentence that tells an agent what to inspect, make, or change using a practitioner’s method. Don’t just name the term.
 
 Give the few terms that explain this reaction. Separate what you observe in the artifact from what you infer about its maker's intent.
 
