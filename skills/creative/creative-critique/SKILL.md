@@ -16,7 +16,7 @@ Inspect the actual artifact or reference. For interactive work, try representati
 
 ## 3. Give the verdict
 
-Lead with the verdict (ship it, give it another pass, or rethink the direction) and what to preserve. Prioritize findings by impact, confidence, and effort. For each priority finding, give:
+Use **keep**, **revise**, or **stop** when the evidence supports a verdict against the agreed criteria. Say what to preserve. If a decision depends on taste and no independent observation settles it, leave that decision pending. Label your taste judgment a prediction and say what the user or intended audience could observe to confirm or overturn it. Prioritize findings by impact, confidence, and effort. For each priority finding, give:
 
 - **Observation:** what you saw and where.
 - **Effect:** how it helps or hurts the intended experience. Label interpretation or taste separately from evidence.
