@@ -12,7 +12,7 @@ Identify the artifact, its intended audience and experience, and its constraints
 
 ## 2. Inspect
 
-Inspect the actual artifact or reference. For interactive work, try representative paths and states. Where the project has an outside judge (a test, a measurement, a recorded observation of the audience), run or read it and report the result. State what the available evidence cannot establish. Use domain vocabulary where it explains an observed choice.
+Inspect the actual artifact in the project. For interactive work, try representative paths and states. Where the project has an outside judge (a test, a measurement, an observation the user recorded in the project), run or read it and report the result. The material is the project's files, this session, and the wiki; fetch nothing from outside them. State what the available evidence cannot establish. Use domain vocabulary where it explains an observed choice.
 
 ## 3. Give the verdict
 
