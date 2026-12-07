@@ -31,3 +31,10 @@ flowchart TD
 | You have a reaction but can't name it | [`/creative-vocabulary`](creative-vocabulary/SKILL.md) | Practitioner terms and wording you can reuse in a prompt |
 | You have an artifact or alternatives | [`/creative-critique`](creative-critique/SKILL.md) | A verdict grounded in observations, with specific changes and checks |
 | A session taught you something reusable | [`/creative-distill`](creative-distill/SKILL.md) | Lessons filed with evidence and a concrete situation to reuse them in |
+
+## What the skills read
+
+The skills work from three places: the project's files, the current session, and your wiki. `/creative-critique`, `/creative-vocabulary`, and `/creative-distill` are told to fetch nothing from outside those.
+
+- For work that lives elsewhere, such as a site whose look you like, give the skill a screenshot or a file, not a web address.
+- `/creative-distill` files lessons from the current session only. To capture an article, work with it in a session first, then distill that session.
