@@ -37,4 +37,3 @@ flowchart TD
 - Felix Rieseberg, [How to be more ambitious](https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/)
 - Jason Liu, [Execution Is Free. How Ambitious Are You?](https://youtu.be/bFcob2p6u3A)
 - Addy Osmani, [Your Ambition is your Agent's Bottleneck](https://x.com/addyosmani/status/2128026328871952420)
-- Alasdair Monk, [Making the Rex launch video](https://x.com/almonk/status/2128782424326738428)

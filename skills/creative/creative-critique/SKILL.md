@@ -12,7 +12,7 @@ Identify the artifact, its intended audience and experience, and its constraints
 
 ## 2. Inspect
 
-Inspect the actual artifact or reference. For interactive work, try representative paths and states. Where the project has an outside judge (a test, a measurement, a recorded observation of the audience), run or read it and report the result. When the work stands in for something real (a product demo, a replica, a mockup of shipped UI), check fidelity against the real thing first, then judge direction separately: a pixel match shows a captured state is right, not that the piece communicates. State what the available evidence cannot establish. Use domain vocabulary where it explains an observed choice.
+Inspect the actual artifact or reference. For interactive work, try representative paths and states. Where the project has an outside judge (a test, a measurement, a recorded observation of the audience), run or read it and report the result. State what the available evidence cannot establish. Use domain vocabulary where it explains an observed choice.
 
 ## 3. Give the verdict
 
