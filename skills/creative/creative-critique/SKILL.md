@@ -12,11 +12,11 @@ Identify the artifact, its intended audience and experience, and its constraints
 
 ## 2. Inspect
 
-Inspect the actual artifact in the project. For interactive work, try representative paths and states. Where the project has an outside judge (a test, a measurement, an observation the user recorded in the project), run or read it and report the result. The material is the project's files, this session, and the wiki; fetch nothing from outside them. State what the available evidence cannot establish. Use domain vocabulary where it explains an observed choice.
+Inspect the actual artifact in the project. For interactive work, try representative paths and states. Where the project has an outside judge (a test, a measurement, an observation the user recorded in the project), run or read it and report the result. The material is the project's files, this session, and the wiki; fetch nothing from outside them. Separate correctness evidence from evidence of usefulness or the intended experience. A passing technical check establishes only what it covers; where the intended outcome is untested, state the hypothesis and the next observation needed. State what the available evidence cannot establish. Use domain vocabulary where it explains an observed choice.
 
 ## 3. Give the verdict
 
-Use **keep**, **revise**, or **stop** when the evidence supports a verdict against the agreed criteria. Say what to preserve. If a decision depends on taste and no independent observation settles it, leave that decision pending. Label your taste judgment a prediction and say what the user or intended audience could observe to confirm or overturn it. Prioritize findings by impact, confidence, and effort. For each priority finding, give:
+Use **keep**, **revise**, or **stop** when the evidence supports a verdict against the agreed criteria. Scope the verdict to what was established: technical success can justify keeping a prototype for further testing without establishing release readiness. Say what to preserve. If a decision depends on taste and no independent observation settles it, leave that decision pending. Label your taste judgment a prediction and say what the user or intended audience could observe to confirm or overturn it. Prioritize findings by impact, confidence, and effort. For each priority finding, give:
 
 - **Observation:** what you saw and where.
 - **Effect:** how it helps or hurts the intended experience. Label interpretation or taste separately from evidence.
