@@ -19,7 +19,7 @@ The creative skills read learned vocabulary and criteria from a **wiki** and `cr
 Present what you found and ask one question at a time, leading with the recommended answer so the user can accept it in a word:
 
 1. **Wiki location.** Recommend the candidate you found. With none, ask where to create one.
-2. **Wiki procedure**, only when the chosen directory lacks one. Recommend writing a short `AGENTS.md` there that says where sources and pages live, how to ingest a source, and how to query, following [Karpathy's LLM Wiki method](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f), with an empty index page.
+2. **Wiki procedure**, only when the chosen directory lacks one. Recommend writing a short `AGENTS.md` there that says where sources and pages live, how to ingest a source, and how to query, with an empty index page.
 3. **Scope**, only when run inside a project that has its own instructions file. Recommend user-level; offer project-level for a project that keeps its own wiki, which then takes precedence there.
 
 ## 3. Write

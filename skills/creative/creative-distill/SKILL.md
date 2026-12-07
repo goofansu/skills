@@ -1,6 +1,6 @@
 ---
 name: creative-distill
-description: File the reusable lessons from a session or source into my wiki.
+description: File the reusable lessons from this session into my wiki.
 disable-model-invocation: true
 ---
 
@@ -8,7 +8,7 @@ disable-model-invocation: true
 
 ## 1. Select lessons
 
-Review the requested sources; with none named, review this session. Keep a term, principle, method, pattern, or evaluation criterion only when you can name a concrete situation where it would help again. Separate transferable lessons from project decisions and open hypotheses.
+Review this session: what was built, decided, tried, and observed. The session is the only material. Leave a URL or document the session did not work with unread, and tell the user this skill files lessons from sessions only. Keep a term, principle, method, pattern, or evaluation criterion only when you can name a concrete situation where it would help again. Separate transferable lessons from project decisions and open hypotheses.
 
 ## 2. Write the entries
 

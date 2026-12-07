@@ -30,10 +30,4 @@ flowchart TD
 | Before starting a task | [`/creative-ambition`](creative-ambition/SKILL.md) | A brief using the most useful of Speed, Altitude, Depth, and Range, with a check beyond your or the agent's opinion |
 | You have a reaction but can't name it | [`/creative-vocabulary`](creative-vocabulary/SKILL.md) | Practitioner terms and wording you can reuse in a prompt |
 | You have an artifact or alternatives | [`/creative-critique`](creative-critique/SKILL.md) | A verdict grounded in observations, with specific changes and checks |
-| A session or source taught you something reusable | [`/creative-distill`](creative-distill/SKILL.md) | Lessons filed with evidence and a concrete situation to reuse them in |
-
-## Sources
-
-- Felix Rieseberg, [How to be more ambitious](https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/)
-- Jason Liu, [Execution Is Free. How Ambitious Are You?](https://youtu.be/bFcob2p6u3A)
-- Addy Osmani, [Your Ambition is your Agent's Bottleneck](https://x.com/addyosmani/status/2128026328871952420)
+| A session taught you something reusable | [`/creative-distill`](creative-distill/SKILL.md) | Lessons filed with evidence and a concrete situation to reuse them in |
